@@ -1,7 +1,6 @@
 import _io
 import copy
 
-import numpy as np
 
 from src.common.grid import print_grid
 

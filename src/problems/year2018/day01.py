@@ -1,4 +1,4 @@
-""" Advent of Code 2018 - Day 1: Chronal Calibration
+"""Advent of Code 2018 - Day 1: Chronal Calibration
 
 "We've detected some temporal anomalies," one of Santa's Elves at the Temporal
 Anomaly Research and Detection Instrument Station tells you. She sounded pretty
@@ -77,7 +77,6 @@ What is the first frequency your device reaches twice?
 
 from itertools import cycle
 
-
 PATH_FILE_INPUT = "day_1_input.txt"
 
 
@@ -107,5 +106,5 @@ def main():
     print("Second half solution :", second_half(data))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

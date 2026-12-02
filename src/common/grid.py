@@ -1,4 +1,4 @@
-from typing import Any, Iterable, Generator
+from typing import Any, Iterable
 
 
 def grid_init_empty(width: int, height: int, value: Any) -> list[list[Any]]:

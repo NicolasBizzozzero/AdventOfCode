@@ -1,6 +1,5 @@
 import copy
 import json
-import re
 
 
 def parse_input(data: str):

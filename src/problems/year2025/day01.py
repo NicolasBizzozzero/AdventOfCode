@@ -1,8 +1,4 @@
 import _io
-import math
-from collections import Counter
-
-import numpy as np
 
 
 def parse_input(fp: _io.FileIO):

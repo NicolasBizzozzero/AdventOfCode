@@ -2,8 +2,6 @@ import _io
 import math
 from collections import Counter
 
-import numpy as np
-
 
 def parse_input(fp: _io.FileIO):
     sequence = []
@@ -14,8 +12,11 @@ def parse_input(fp: _io.FileIO):
 
 
 def main(sequence: list[tuple[str, int]]) -> tuple[int, int]:
-    most_used, least_used = find_things_used_a_lot(sequence), find_things_not_used(sequence)
+    most_used, least_used = find_things_used_a_lot(sequence), find_things_not_used(
+        sequence
+    )
     return math.prod(most_used), math.prod(least_used)
+
 
 def find_things_used_a_lot(sequence: list[tuple[str, int]]) -> list[int]:
     return [identifier[0] for identifier in Counter(sequence).most_common(3)]

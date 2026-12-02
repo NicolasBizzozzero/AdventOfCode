@@ -1,4 +1,4 @@
-from itertools import islice, combinations
+from itertools import combinations
 
 from tqdm import tqdm
 

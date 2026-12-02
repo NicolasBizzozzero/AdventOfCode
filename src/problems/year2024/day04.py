@@ -3,7 +3,6 @@ from typing import Any
 
 from src.common.grid import rotate_90_right
 
-
 # TODO: Make iterators
 
 

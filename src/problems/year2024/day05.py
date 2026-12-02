@@ -52,7 +52,7 @@ def level2(
 
 
 def compute_ordering_dictionary(
-    page_ordering_rules: list[tuple[str, str]]
+    page_ordering_rules: list[tuple[str, str]],
 ) -> dict[str, list[str]]:
     ordering = dict()
     for page_before, page_after in page_ordering_rules:

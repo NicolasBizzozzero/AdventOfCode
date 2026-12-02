@@ -1,4 +1,4 @@
-""" Advent of Code 2018 - Day 2: Inventory Management System
+"""Advent of Code 2018 - Day 2: Inventory Management System
 
 You stop falling through time, catch your breath, and check the screen on the
 device. "Destination reached. Current Year: 1518. Current Location: North Pole
@@ -68,7 +68,6 @@ fgij.)
 from collections import Counter
 from typing import List
 
-
 PATH_FILE_INPUT = "day_2_input.txt"
 
 
@@ -89,7 +88,7 @@ def second_half(data) -> str:
             diff = sum(_bitwise_nand_str(id1, id2))
             if diff == 1:
                 answer = [str1 for str1, str2 in zip(id1, id2) if str1 == str2]
-                return ''.join(answer)
+                return "".join(answer)
 
 
 def _id_contains_identics_chars(id, number_of_identics_chars) -> bool:
@@ -110,5 +109,5 @@ def main():
     print("Second half solution :", second_half(data))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

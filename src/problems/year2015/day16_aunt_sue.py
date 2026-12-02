@@ -1,7 +1,5 @@
 import copy
 
-from src.common.iterators import batched
-
 
 def parse_input(data: str):
     aunts = dict()

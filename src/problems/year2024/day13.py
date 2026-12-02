@@ -97,7 +97,7 @@ def generate_all_buttons_combinations(
 
 
 def get_cheapest_buttons_combination(
-    buttons_combinations: list[tuple[int, int]]
+    buttons_combinations: list[tuple[int, int]],
 ) -> tuple[int, int]:
     cheapest_combination = buttons_combinations[0]
     cheapest_cost = compute_cost(cheapest_combination)
