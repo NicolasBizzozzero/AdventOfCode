@@ -1,8 +1,13 @@
 import copy
+from typing import TextIO
 
 
-def parse_input(data: str):
-    return data.strip()
+def parse_input(fp: TextIO):
+    data = []
+    for raw in fp:
+        raw = raw.strip()
+        data.append(raw)
+    return data
 
 
 def main(data) -> tuple[int, int]:
